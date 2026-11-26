@@ -1,0 +1,2306 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>IRON ABCD — Hipertrofia Avançado</title>
+
+  <!-- Configurações de Web App (Tela Cheia no iPhone e Android) -->
+  <meta name="theme-color" content="#0B0B0D" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="IRON ABCD" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADm0lEQVR42u3dvW4aQRSAURhtEyFLSK5wkSYvEMnvkTeP5GdIYSpLdG7TRAgjIPszszt39nxlnAh2OL4zgCDb3e5pI90qWQLBITgEh+AQHIJDcAgOwSE4pOu6xe/B4fDdw3Cv4/HPgre+nf+NNxqiWJkPBxPhlMyB4zGL0+nDg32v/f55QSJlcdxjAURGKOWIlMJxkwUT5ZSUIFIEx5UMJuZRkt1HIiNuV2ub/cifc3Jg0dgISWQYIWUnx+W9waKSETJ9fiQyWh0h0+dHIoOPIjjIaNtHyn5vVOERdW4cZ5JkVO5j9PBIE2UoROMerzTxloyNhg8fKddtq73Dx2AcNpT1bC5pEZIKMTzSOHpkrOGZi48mKAcOp421nTzGTA57ykpOHrYVTcZhT1nhzjJ4cthT1rOz2FYEh+DQ3Di8MNresaPPmdTkEByCQ3AIDsEhOASH4BAcgkOCQ/3rqr1nv7/9vPej18+3iGsd7opSuHX8709dUcs4+qxULB9BryhFXMdYPuJekQOp4BAcgkNwCA7V2dyvkL6/f/lC7pcXH8Gtd8W6pS7y8g8RqXPFbCtaGsfNX4KePzU2lloxk0NwCA7BITgEh+AQHIJDcAgOCQ7BIThUslo+K3t+D/r449eIf1Vzca/I5BAcgkNwCA7BITgEh+AQHIJDgkP9q+WNt/PHxgd9o16Ij+ePu6Ia3oEzOQSH4BAcgkNwCA7BITgEh+CQ4BAcgkMN4Hj83rovxq9zxUwO3a2b+VfB/7cSaMW6RS5YIVbMtiI4BIfgEByCQ3D06vXzLfvfdEXtTI4+axRFRugrShFXM5aMuFfUhf5ta8mHM4fgEByCQ3BIcAgOwSE4BIfgEBxqH8fx+O+jE/v9syUL3fkRPD+mJodsK4JDleJw7GjgwJEZR5/zi6LU89G0rSgrDjvLGvaUYTjsLKvaU2wryofDS6XR95RB4z9Nvz21d9oYicPJYw2njQxnDsOj4bExEsclQD6iyBgx8kdODptL2xvK1G3FM5cmn6FkO3PYXJo8auTB4fDR5FEj2+Tgo1UZebYVPpqUsdlstrvdU5a7dTh8+Yru0+nDQ7XgISPL08lsb7xd3RsjJLqMnJPDCGmJRebJYYQ0JqPI5Lg5P0yRciYKySiI4wERSjKa2JR8K6MsjsdEQBkNojSL+XD0IaIpB7vwOCiJYmJJHKxUq6E6HKo2H00QHIJDcAgOwSE4BIfgEBxab38BS9Zc8CASt4sAAAAASUVORK5CYII=" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADm0lEQVR42u3dvW4aQRSAURhtEyFLSK5wkSYvEMnvkTeP5GdIYSpLdG7TRAgjIPszszt39nxlnAh2OL4zgCDb3e5pI90qWQLBITgEh+AQHIJDcAgOwSE4pOu6xe/B4fDdw3Cv4/HPgre+nf+NNxqiWJkPBxPhlMyB4zGL0+nDg32v/f55QSJlcdxjAURGKOWIlMJxkwUT5ZSUIFIEx5UMJuZRkt1HIiNuV2ub/cifc3Jg0dgISWQYIWUnx+W9waKSETJ9fiQyWh0h0+dHIoOPIjjIaNtHyn5vVOERdW4cZ5JkVO5j9PBIE2UoROMerzTxloyNhg8fKddtq73Dx2AcNpT1bC5pEZIKMTzSOHpkrOGZi48mKAcOp421nTzGTA57ykpOHrYVTcZhT1nhzjJ4cthT1rOz2FYEh+DQ3Di8MNresaPPmdTkEByCQ3AIDsEhOASH4BAcgkOCQ/3rqr1nv7/9vPej18+3iGsd7opSuHX8709dUcs4+qxULB9BryhFXMdYPuJekQOp4BAcgkNwCA7V2dyvkL6/f/lC7pcXH8Gtd8W6pS7y8g8RqXPFbCtaGsfNX4KePzU2lloxk0NwCA7BITgEh+AQHIJDcAgOCQ7BIThUslo+K3t+D/r449eIf1Vzca/I5BAcgkNwCA7BITgEh+AQHIJDgkP9q+WNt/PHxgd9o16Ij+ePu6Ia3oEzOQSH4BAcgkNwCA7BITgEh+CQ4BAcgkMN4Hj83rovxq9zxUwO3a2b+VfB/7cSaMW6RS5YIVbMtiI4BIfgEByCQ3D06vXzLfvfdEXtTI4+axRFRugrShFXM5aMuFfUhf5ta8mHM4fgEByCQ3BIcAgOwSE4BIfgEBxqH8fx+O+jE/v9syUL3fkRPD+mJodsK4JDleJw7GjgwJEZR5/zi6LU89G0rSgrDjvLGvaUYTjsLKvaU2wryofDS6XR95RB4z9Nvz21d9oYicPJYw2njQxnDsOj4bExEsclQD6iyBgx8kdODptL2xvK1G3FM5cmn6FkO3PYXJo8auTB4fDR5FEj2+Tgo1UZebYVPpqUsdlstrvdU5a7dTh8+Yru0+nDQ7XgISPL08lsb7xd3RsjJLqMnJPDCGmJRebJYYQ0JqPI5Lg5P0yRciYKySiI4wERSjKa2JR8K6MsjsdEQBkNojSL+XD0IaIpB7vwOCiJYmJJHKxUq6E6HKo2H00QHIJDcAgOwSE4BIfgEBxab38BS9Zc8CASt4sAAAAASUVORK5CYII=" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            bg: '#0B0B0D',
+            card: '#141418',
+            cardHover: '#1A1A20',
+            borderSubtle: '#24242B',
+            accent: '#E11D48',
+            accentDark: '#BE123C',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Configurações globais minimalistas e otimizadas para toque */
+    html, body {
+      background-color: #0B0B0D;
+      color: #FAFAFA;
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: none;
+    }
+
+    /* Respeita área segura (notch e barra inferior do iPhone em modo tela cheia) */
+    header {
+      padding-top: calc(0.875rem + env(safe-area-inset-top));
+    }
+    nav {
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* Evita zoom automático no iOS ao focar campos numéricos */
+    input[type="text"], input[type="number"] {
+      font-size: 16px;
+    }
+
+    /* Remove setas padrão dos inputs numéricos */
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+
+    /* Animação suave de pulso para cronômetro ativo */
+    @keyframes pulse-ring {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .animate-pulse-soft {
+      animation: pulse-ring 1.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    /* Barra de rolagem discreta */
+    ::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0B0D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #24242B;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#0B0B0D] text-white selection:bg-[#E11D48] selection:text-white">
+
+  <!-- Container Mobile-First centralizado (máx. 540px para sensação nativa de app) -->
+  <div id="app-shell" class="mx-auto max-w-lg min-h-screen flex flex-col relative">
+
+    <!-- ==================== HEADER FIXO ==================== -->
+    <header class="sticky top-0 z-30 bg-[#0B0B0D]/95 backdrop-blur-md border-b border-[#24242B] px-4 pt-3.5 pb-3">
+      <div class="flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-2.5 w-2.5 rounded-full bg-[#E11D48] shadow-[0_0_10px_#E11D48]"></span>
+            <h1 class="text-sm font-extrabold tracking-wider uppercase text-white truncate">
+              Hipertrofia Avançado
+            </h1>
+          </div>
+          <p id="header-subtitle" class="text-xs text-zinc-400 mt-0.5 truncate">
+            Divisão ABCD • 4x Semana
+          </p>
+        </div>
+
+        <!-- Cronômetro da Sessão + Controle de Som -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="btn-sound-toggle"
+            type="button"
+            aria-label="Alternar alerta sonoro"
+            class="h-9 w-9 rounded-xl bg-[#141418] border border-[#24242B] flex items-center justify-center text-zinc-300 active:scale-95 transition"
+            title="Som do cronômetro"
+          >
+            <!-- Ícone dinâmico via JS -->
+          </button>
+
+          <button
+            id="btn-session-timer"
+            type="button"
+            class="h-9 px-3 rounded-xl bg-[#141418] border border-[#24242B] flex items-center gap-2 text-xs font-semibold tabular-nums active:scale-95 transition"
+            title="Iniciar ou pausar tempo da sessão"
+          >
+            <span id="session-dot" class="h-2 w-2 rounded-full bg-zinc-500"></span>
+            <span id="session-time-display" class="text-white">00:00</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Barra de Progresso do Treino (visível na aba Treinos) -->
+      <div id="header-progress-wrap" class="mt-3">
+        <div class="flex items-center justify-between text-[11px] font-medium text-zinc-400 mb-1.5">
+          <span id="progress-label">Progresso do dia</span>
+          <span id="progress-text" class="text-white font-semibold tabular-nums">0% (0/0 séries)</span>
+        </div>
+        <div class="w-full h-1.5 bg-[#1C1C22] rounded-full overflow-hidden">
+          <div id="progress-bar" class="h-full bg-[#E11D48] rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
+    <main id="main-content" class="flex-1 px-4 pt-4 pb-28">
+      <!-- Renderizado dinamicamente pelas abas Treinos ou Histórico -->
+    </main>
+
+    <!-- ==================== CRONÔMETRO DE DESCANSO FLUTUANTE ==================== -->
+    <div
+      id="rest-timer-bar"
+      class="hidden fixed left-0 right-0 bottom-[74px] z-40 px-3 pointer-events-none"
+      style="bottom: calc(74px + env(safe-area-inset-bottom));"
+    >
+      <div class="mx-auto max-w-lg pointer-events-auto bg-[#141418]/98 backdrop-blur-lg border border-[#E11D48]/60 shadow-[0_8px_30px_rgba(0,0,0,0.75)] rounded-2xl overflow-hidden">
+        <!-- Linha de progresso do descanso -->
+        <div class="w-full h-1 bg-[#24242B]">
+          <div id="rest-progress-fill" class="h-full bg-[#E11D48] transition-all duration-300" style="width: 100%"></div>
+        </div>
+
+        <div class="px-3.5 py-2.5 flex items-center justify-between gap-2">
+          <!-- Info do tempo -->
+          <div class="flex items-center gap-2.5 min-w-0">
+            <div class="h-10 w-10 rounded-xl bg-[#E11D48]/15 border border-[#E11D48]/40 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-[#E11D48]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="13" r="8" />
+                <path stroke-linecap="round" d="M12 9v4l2.5 1.5M9.5 3h5M12 3v2" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                <span class="text-[10px] uppercase tracking-wider font-bold text-[#E11D48]">Descanso</span>
+                <span id="rest-exercise-hint" class="text-[10px] text-zinc-400 truncate max-w-[110px]"></span>
+              </div>
+              <div id="rest-time-display" class="text-2xl font-black tracking-tight tabular-nums leading-none mt-0.5 text-white">
+                02:00
+              </div>
+            </div>
+          </div>
+
+          <!-- Controles rápidos (-15s, +15s, Pausar/Retomar, Pular) -->
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button
+              id="btn-rest-minus"
+              type="button"
+              class="h-10 px-2.5 rounded-xl bg-[#1E1E24] border border-[#2C2C35] text-xs font-bold text-zinc-200 active:scale-95 transition"
+            >-15s</button>
+            <button
+              id="btn-rest-plus"
+              type="button"
+              class="h-10 px-2.5 rounded-xl bg-[#1E1E24] border border-[#2C2C35] text-xs font-bold text-zinc-200 active:scale-95 transition"
+            >+15s</button>
+            <button
+              id="btn-rest-pause"
+              type="button"
+              aria-label="Pausar ou retomar descanso"
+              class="h-10 w-10 rounded-xl bg-[#E11D48] text-white flex items-center justify-center active:scale-95 transition"
+            >
+              <!-- Ícone Pause/Play via JS -->
+            </button>
+            <button
+              id="btn-rest-skip"
+              type="button"
+              aria-label="Pular descanso"
+              class="h-10 px-2.5 rounded-xl bg-[#1E1E24] border border-[#2C2C35] text-xs font-bold text-zinc-300 active:scale-95 transition"
+            >Pular</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== NAVEGAÇÃO INFERIOR FIXA ==================== -->
+    <nav class="fixed bottom-0 left-0 right-0 z-40 bg-[#0B0B0D]/95 backdrop-blur-md border-t border-[#24242B]">
+      <div class="mx-auto max-w-lg grid grid-cols-2 px-3 py-2 gap-2">
+        <button
+          id="nav-workouts"
+          type="button"
+          class="h-12 rounded-xl flex items-center justify-center gap-2 text-sm font-bold transition active:scale-95"
+        >
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 6.5h-2a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h2m0-11v11m0-11h1.5a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6.5m11-11h2a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2m0-11v11m0-11H16a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h1.5M9 12h6" />
+          </svg>
+          <span>Treinos</span>
+        </button>
+
+        <button
+          id="nav-history"
+          type="button"
+          class="h-12 rounded-xl flex items-center justify-center gap-2 text-sm font-bold transition active:scale-95"
+        >
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+          </svg>
+          <span>Histórico</span>
+          <span id="nav-history-badge" class="hidden text-[11px] px-1.5 py-0.5 rounded-full bg-[#24242B] text-zinc-200 font-bold">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ==================== MODAL CUSTOMIZADO (SEM ALERT/CONFIRM) ==================== -->
+    <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-4">
+      <div class="w-full max-w-md bg-[#141418] border border-[#24242B] rounded-2xl p-5 shadow-2xl">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <span id="modal-tag" class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-[#E11D48]/15 text-[#E11D48] mb-2">Confirmação</span>
+            <h3 id="modal-title" class="text-lg font-extrabold text-white">Finalizar Treino</h3>
+          </div>
+          <button id="modal-close-x" type="button" class="h-8 w-8 rounded-lg bg-[#1E1E24] text-zinc-400 flex items-center justify-center">
+            ✕
+          </button>
+        </div>
+
+        <div id="modal-body" class="mt-3 text-sm text-zinc-300 space-y-3"></div>
+
+        <div class="mt-5 grid grid-cols-2 gap-2.5">
+          <button
+            id="modal-cancel"
+            type="button"
+            class="h-12 rounded-xl bg-[#1E1E24] border border-[#2C2C35] text-sm font-bold text-zinc-200 active:scale-95 transition"
+          >Cancelar</button>
+          <button
+            id="modal-confirm"
+            type="button"
+            class="h-12 rounded-xl bg-[#E11D48] hover:bg-[#BE123C] text-sm font-bold text-white active:scale-95 transition"
+          >Confirmar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TOAST FLUTUANTE ==================== -->
+    <div id="toast-container" class="fixed top-16 left-4 right-4 z-50 pointer-events-none flex justify-center">
+      <div
+        id="toast-box"
+        class="hidden pointer-events-auto max-w-md w-full bg-[#18181E] border border-[#E11D48] text-white px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-3 transition-all"
+      >
+        <span class="h-2.5 w-2.5 rounded-full bg-[#E11D48] shrink-0"></span>
+        <span id="toast-message" class="text-xs font-semibold leading-snug"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LÓGICA DO APLICATIVO ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. DADOS COMPLETOS DA FICHA ABCD (HIPERTROFIA AVANÇADO — 4X SEMANA)
+      // =========================================================================
+      const WORKOUTS = {
+        A: {
+          id: 'A',
+          shortLabel: 'Treino A',
+          title: 'Peito, Tríceps e Abdominal',
+          focus: 'Empurrar + Core Supra',
+          exercises: [
+            {
+              id: 'a1',
+              name: 'Crucifixo Máquina (Peck Deck)',
+              muscle: 'Peitoral',
+              svgType: 'peck_deck',
+              obs: 'Pré-ativação e foco na contração.',
+              badges: [],
+              execution: 'Ajuste o banco para que as manoplas fiquem na linha média do peito. Encoste bem a lombar e as escápulas, mantenha os cotovelos levemente flexionados e feche os braços à frente até quase encostar as mãos; retorne controlando até sentir alongar o peitoral.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '10', defaultReps: 10, rest: 90 },
+                { type: 'normal', label: '2', targetReps: '10', defaultReps: 10, rest: 90 },
+                { type: 'normal', label: '3', targetReps: '10', defaultReps: 10, rest: 90 },
+              ]
+            },
+            {
+              id: 'a2',
+              name: 'Banco Supino Reto',
+              muscle: 'Peitoral Médio',
+              svgType: 'bench_flat',
+              obs: 'Progressão de carga nas duas últimas.',
+              badges: ['Progressão'],
+              execution: 'Deite com os olhos alinhados sob a barra, pés firmes no chão e escápulas retraídas. Segure um pouco além da largura dos ombros, desça controlado até a linha inferior do peito com cotovelos a ~45° e empurre de volta sem travar totalmente os cotovelos.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 90 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 90 },
+                { type: 'heavy', label: '3', targetReps: '6-10', defaultReps: 8, rest: 120, note: 'Carga alta' },
+                { type: 'heavy', label: '4', targetReps: '6-10', defaultReps: 8, rest: 120, note: 'Carga alta' },
+              ]
+            },
+            {
+              id: 'a3',
+              name: 'Banco Supino Inclinado',
+              muscle: 'Peitoral Superior',
+              svgType: 'bench_incline',
+              obs: '',
+              badges: [],
+              execution: 'Regule o encosto entre 30° e 45°. Com escápulas fechadas e pés fixos no chão, desça a barra na direção da parte superior do peitoral (próximo à clavícula) e empurre verticalmente com controle.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 90 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 90 },
+                { type: 'heavy', label: '3', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'heavy', label: '4', targetReps: '6-10', defaultReps: 8, rest: 120 },
+              ]
+            },
+            {
+              id: 'a4',
+              name: 'Crossover Polia Alta',
+              muscle: 'Peitoral Inferior',
+              svgType: 'cable_crossover',
+              obs: 'Alternar semanalmente com Polia Baixa.',
+              badges: [],
+              execution: 'Polias no ponto mais alto, dê um passo à frente e incline levemente o tronco. Com cotovelos semiflexionados, puxe os cabos para baixo e para o centro na frente do quadril e retorne abrindo o peito sem elevar os ombros.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-10', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'a5',
+              name: 'Supino Reto Articulado (ou Máquina)',
+              muscle: 'Peitoral',
+              svgType: 'machine_press',
+              obs: 'Rest-Pause: na última série, reduzir 20% da carga, aguardar 30s e fazer o máximo de repetições.',
+              badges: ['Rest-Pause', 'Série Máx'],
+              execution: 'Ajuste o assento para que as pegadas alinhem ao meio do peito. Costas e cabeça apoiadas, empurre as alavancas para a frente contraindo o peitoral e retorne devagar até o alongamento máximo.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'special', label: 'MÁX', targetReps: 'Rest-Pause', defaultReps: 12, rest: 120, note: '-20% carga após 30s' },
+              ]
+            },
+            {
+              id: 'a6',
+              name: 'Tríceps na Polia com Barra Reta',
+              muscle: 'Tríceps',
+              svgType: 'triceps_pushdown',
+              obs: '',
+              badges: [],
+              execution: 'Polia alta, pegada pronada (palmas para baixo). Cole os cotovelos junto às costelas, estenda totalmente os antebraços empurrando a barra para as coxas e volte até pouco acima de 90° sem mover os cotovelos.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-12', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'a7',
+              name: 'Tríceps Testa na Polia com Corda',
+              muscle: 'Tríceps',
+              svgType: 'triceps_skull_cable',
+              obs: '',
+              badges: [],
+              execution: 'Polia na altura do rosto ou acima da cabeça, de costas para o aparelho, dê um passo à frente e incline o tronco. Cotovelos apontados para frente e fixos, estenda os braços abrindo levemente as pontas da corda no final.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-10', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'a8',
+              name: 'Tríceps Francês na Polia com Corda',
+              muscle: 'Tríceps (Cabeça Longa)',
+              svgType: 'triceps_overhead_cable',
+              obs: '',
+              badges: [],
+              execution: 'Polia na altura baixa/média, de costas para a máquina, leve a corda atrás da cabeça com cotovelos apontando para cima. Estenda os antebraços acima da cabeça mantendo os braços próximos às orelhas.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-10', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'a9',
+              name: 'Abdominal Supra na Polia (Crunch)',
+              muscle: 'Abdômen Supra',
+              svgType: 'cable_crunch',
+              obs: '',
+              badges: [],
+              execution: 'Ajoelhe-se de frente para a polia alta segurando a corda ao lado das orelhas. Mantenha o quadril fixo e enrole a coluna levando o peito em direção ao umbigo sem puxar com os braços.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '12-15', defaultReps: 15, rest: 60 },
+                { type: 'normal', label: '2', targetReps: '12-15', defaultReps: 15, rest: 60 },
+                { type: 'normal', label: '3', targetReps: '12-15', defaultReps: 15, rest: 60 },
+                { type: 'normal', label: '4', targetReps: '12-15', defaultReps: 15, rest: 60 },
+              ]
+            }
+          ]
+        },
+
+        B: {
+          id: 'B',
+          shortLabel: 'Treino B',
+          title: 'Costas e Bíceps',
+          focus: 'Puxar + Flexores de Cotovelo',
+          exercises: [
+            {
+              id: 'b1',
+              name: 'Barra Fixa (Pegada Aberta)',
+              muscle: 'Dorsal',
+              svgType: 'pullup',
+              obs: 'Se usar peso corporal, registre seu peso ou carga adicional.',
+              badges: ['Série Máx'],
+              execution: 'Mãos mais abertas que os ombros (palmas para frente). Inicie abaixando os ombros (depressão escapular) e suba até o queixo passar a barra; desça controlando até estender os braços.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'special', label: 'MÁX', targetReps: 'Falha', defaultReps: 8, rest: 120 },
+              ]
+            },
+            {
+              id: 'b2',
+              name: 'Puxada Aberta Barra Reta',
+              muscle: 'Dorsal',
+              svgType: 'lat_pulldown',
+              obs: '1 série leve de aquecimento antes das 4 séries válidas.',
+              badges: ['Aquecimento'],
+              execution: 'Prenda bem as coxas no apoio. Pegada aberta, incline levemente o tronco para trás, puxe a barra à parte superior do peito levando os cotovelos para baixo e retorne alongando as dorsais.',
+              sets: [
+                { type: 'warmup', label: 'AQUEC', targetReps: '15-20', defaultReps: 18, rest: 60 },
+                { type: 'normal', label: '1', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '4', targetReps: '6-12', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'b3',
+              name: 'Remada Baixa Triângulo',
+              muscle: 'Costas Médias',
+              svgType: 'seated_row',
+              obs: 'Drop-set: na última, carga máxima reduzindo 5–10 kg duas vezes sem descanso (8+8+8).',
+              badges: ['Drop-set'],
+              execution: 'Pés firmes no apoio e joelhos levemente flexionados. Coluna ereta, puxe o triângulo ao umbigo fechando as escápulas e estenda à frente sem arredondar a lombar.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'special', label: 'DROP', targetReps: '8+8+8', defaultReps: 24, rest: 120, note: 'Reduz 5-10kg 2x' },
+              ]
+            },
+            {
+              id: 'b4',
+              name: 'Remada Curvada Máquina Supinada (ou Barra)',
+              muscle: 'Dorsal / Romboides',
+              svgType: 'bent_row',
+              obs: '',
+              badges: [],
+              execution: 'Pegada supinada (palmas para cima) na largura dos ombros. Tronco inclinado, coluna neutra e abdômen firme, puxe em direção ao abdômen inferior com cotovelos rentes ao corpo.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-10', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'b5',
+              name: 'Pulldown Barra Aberta',
+              muscle: 'Grande Dorsal',
+              svgType: 'straight_arm_pulldown',
+              obs: '',
+              badges: ['Série Máx'],
+              execution: 'Em pé na polia alta, passo atrás e tronco levemente inclinado. Braços quase estendidos, puxe a barra em arco até as coxas usando as dorsais e suba controlando até a linha da cabeça.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'special', label: 'MÁX', targetReps: 'Falha', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'b6',
+              name: 'Remada Articulada Pronada',
+              muscle: 'Costas Superiores',
+              svgType: 'machine_row',
+              obs: 'Cluster: na última, fazer 10 reps + 10s descanso, 3x seguidas (30 reps totais).',
+              badges: ['Cluster'],
+              execution: 'Ajuste o apoio de peito, pegada pronada (palmas para baixo). Puxe os cotovelos para trás levemente abertos ativando o meio das costas e volte devagar.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'special', label: 'CLUST', targetReps: '30 (10+10+10)', defaultReps: 30, rest: 120, note: '10s pausa entre blocos' },
+              ]
+            },
+            {
+              id: 'b7',
+              name: 'Rosca Direta Banco Inclinado',
+              muscle: 'Bíceps (Cabeça Longa)',
+              svgType: 'incline_curl',
+              obs: '',
+              badges: [],
+              execution: 'Banco a ~45°, braços caídos na vertical atrás da linha do tronco. Flexione os cotovelos subindo os halteres com palmas para cima sem jogar os cotovelos para frente.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-10', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'b8',
+              name: 'Rosca Scott Unilateral com Halteres',
+              muscle: 'Bíceps (Pico)',
+              svgType: 'scott_curl',
+              obs: '',
+              badges: ['Série Máx'],
+              execution: 'Axila bem encaixada no topo do banco Scott, braço totalmente apoiado. Suba o halter contraindo o bíceps e desça devagar quase até estender totalmente.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'special', label: 'MÁX', targetReps: 'Falha', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'b9',
+              name: 'Rosca Martelo Alternada com Halteres',
+              muscle: 'Braquial / Antebraço',
+              svgType: 'hammer_curl',
+              obs: '',
+              badges: [],
+              execution: 'Em pé, pegada neutra (polegares para frente). Suba um braço de cada vez mantendo o cotovelo fixo junto ao corpo e controle a descida.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-10', defaultReps: 10, rest: 120 },
+              ]
+            }
+          ]
+        },
+
+        C: {
+          id: 'C',
+          shortLabel: 'Treino C',
+          title: 'Ombro, Posteriores e Abdominal',
+          focus: 'Deltoides + Cadeia Posterior + Core Infra',
+          exercises: [
+            {
+              id: 'c1',
+              name: 'Desenvolvimento com Halteres Sentado',
+              muscle: 'Deltoide Anterior/Lateral',
+              svgType: 'shoulder_press',
+              obs: '1 aquecimento + 3 séries de trabalho + 1 top set pesada (4-8 reps).',
+              badges: ['Aquecimento', 'Top Set'],
+              execution: 'Banco a ~80°–85°, costas apoiadas. Halteres na altura das orelhas com cotovelos levemente à frente, empurre para cima sem travar totalmente e desça controlado.',
+              sets: [
+                { type: 'warmup', label: 'AQUEC', targetReps: '15-20', defaultReps: 18, rest: 60 },
+                { type: 'normal', label: '1', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-12', defaultReps: 10, rest: 120 },
+                { type: 'heavy', label: '4', targetReps: '4-8', defaultReps: 6, rest: 120, note: 'Top set pesada' },
+              ]
+            },
+            {
+              id: 'c2',
+              name: 'Elevação Lateral com Halteres',
+              muscle: 'Deltoide Lateral',
+              svgType: 'lateral_raise',
+              obs: '',
+              badges: ['Série Máx'],
+              execution: 'Em pé, cotovelos levemente flexionados. Eleve os braços lateralmente (em leve diagonal à frente) até a altura dos ombros sem encolher o trapézio e desça devagar.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-10', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-10', defaultReps: 10, rest: 120 },
+                { type: 'special', label: 'MÁX', targetReps: 'Falha', defaultReps: 12, rest: 120 },
+              ]
+            },
+            {
+              id: 'c3',
+              name: 'Elevação Lateral na Polia Baixa (ou Máquina)',
+              muscle: 'Deltoide Lateral',
+              svgType: 'cable_lateral',
+              obs: '',
+              badges: [],
+              execution: 'De lado para a polia baixa, segure o pegador com a mão mais distante. Eleve o braço lateralmente até a linha do ombro mantendo tensão constante no cabo.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-12', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'c4',
+              name: 'Crucifixo Inverso Unilateral na Polia',
+              muscle: 'Deltoide Posterior',
+              svgType: 'reverse_fly_cable',
+              obs: '',
+              badges: [],
+              execution: 'Polia na altura dos ombros, de lado para o aparelho. Com o braço mais distante semiflexionado, puxe horizontalmente para trás focando no deltoide posterior.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-12', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'c5',
+              name: 'Encolhimento de Ombros no Smith (ou Halteres)',
+              muscle: 'Trapézio Superior',
+              svgType: 'shrug_smith',
+              obs: '',
+              badges: [],
+              execution: 'Em pé, barra à frente das coxas com braços estendidos. Eleve os ombros reto em direção às orelhas (sem girar), segure 1s no topo e desça alongando bem o trapézio.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '15-20', defaultReps: 18, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '15-20', defaultReps: 18, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '15-20', defaultReps: 18, rest: 120 },
+              ]
+            },
+            {
+              id: 'c6',
+              name: 'Stiff Pés Próximos com Barra Livre',
+              muscle: 'Isquiotibiais / Glúteos',
+              svgType: 'stiff',
+              obs: '',
+              badges: [],
+              execution: 'Pés próximos e joelhos apenas destravados. Empurre o quadril para trás com coluna totalmente reta, deslizando a barra rente às pernas até o meio das canelas e suba contraindo glúteos e posteriores.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '4', targetReps: '6-10', defaultReps: 8, rest: 120 },
+              ]
+            },
+            {
+              id: 'c7',
+              name: 'Cadeira Flexora',
+              muscle: 'Posteriores de Coxa',
+              svgType: 'seated_leg_curl',
+              obs: 'Isometria: segurar 3s no pico de contração em cada rep das 3 primeiras séries; última série carga máxima até falhar.',
+              badges: ['Isometria 3s', 'Série Máx'],
+              execution: 'Alinhe o eixo da máquina aos joelhos e prenda o apoio acima das coxas. Flexione os joelhos levando os calcanhares para baixo e para trás controlando o retorno.',
+              sets: [
+                { type: 'iso', label: '1', targetReps: '6-12 (Iso 3s)', defaultReps: 10, rest: 120, note: '3s contração' },
+                { type: 'iso', label: '2', targetReps: '6-12 (Iso 3s)', defaultReps: 10, rest: 120, note: '3s contração' },
+                { type: 'iso', label: '3', targetReps: '6-12 (Iso 3s)', defaultReps: 10, rest: 120, note: '3s contração' },
+                { type: 'special', label: 'MÁX', targetReps: 'Carga máx', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'c8',
+              name: 'Mesa Flexora (ou Flexora Unilateral)',
+              muscle: 'Posteriores de Coxa',
+              svgType: 'lying_leg_curl',
+              obs: '',
+              badges: ['Série Máx'],
+              execution: 'Deitado de bruços com quadril pressionado no banco (sem levantar o bumbum) e rolo acima dos calcanhares. Flexione os joelhos levando o rolo em direção aos glúteos e desça devagar.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'special', label: 'MÁX', targetReps: 'Falha', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'c9',
+              name: 'Elevação Pélvica na Máquina',
+              muscle: 'Glúteos',
+              svgType: 'hip_thrust',
+              obs: '',
+              badges: [],
+              execution: 'Parte superior das costas apoiada no encosto, cinto sobre o quadril e pés firmes (joelhos a ~90° no topo). Empurre o quadril para cima contraindo forte os glúteos.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-10', defaultReps: 8, rest: 120 },
+              ]
+            },
+            {
+              id: 'c10',
+              name: 'Abdominal Infra (Elevação de Pernas)',
+              muscle: 'Abdômen Infra',
+              svgType: 'leg_raise',
+              obs: '',
+              badges: [],
+              execution: 'Na barra fixa ou cadeira romana, estabilize os ombros e eleve os joelhos/pernas girando a pelve para cima em direção ao peito; desça devagar sem balançar.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '12-15', defaultReps: 15, rest: 60 },
+                { type: 'normal', label: '2', targetReps: '12-15', defaultReps: 15, rest: 60 },
+                { type: 'normal', label: '3', targetReps: '12-15', defaultReps: 15, rest: 60 },
+                { type: 'normal', label: '4', targetReps: '12-15', defaultReps: 15, rest: 60 },
+              ]
+            }
+          ]
+        },
+
+        D: {
+          id: 'D',
+          shortLabel: 'Treino D',
+          title: 'Quadríceps e Panturrilhas',
+          focus: 'Inferiores Anterior + Tríceps Sural',
+          exercises: [
+            {
+              id: 'd1',
+              name: 'Adução de Quadril Máquina',
+              muscle: 'Adutores',
+              svgType: 'hip_adduction',
+              obs: '',
+              badges: [],
+              execution: 'Lombar apoiada, ajuste a abertura à sua flexibilidade. Feche as pernas aproximando os joelhos de forma controlada, segure brevemente e abra devagar sem bater os pesos.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '15', defaultReps: 15, rest: 120 },
+              ]
+            },
+            {
+              id: 'd2',
+              name: 'Agachamento Smith',
+              muscle: 'Quadríceps / Glúteos',
+              svgType: 'smith_squat',
+              obs: '',
+              badges: [],
+              execution: 'Barra apoiada no trapézio, pés levemente à frente da linha da barra na largura dos ombros. Desça mantendo peito aberto e joelhos na direção das pontas dos pés até pelo menos 90° e suba empurrando o chão.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '6-10', defaultReps: 8, rest: 120 },
+                { type: 'normal', label: '4', targetReps: '6-10', defaultReps: 8, rest: 120 },
+              ]
+            },
+            {
+              id: 'd3',
+              name: 'Leg Press 45°',
+              muscle: 'Quadríceps',
+              svgType: 'leg_press',
+              obs: '',
+              badges: [],
+              execution: 'Lombar e quadril totalmente colados no banco. Pés na largura dos ombros na plataforma, desça os joelhos em direção ao peito com controle e empurre sem hiperestender os joelhos.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-12', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'd4',
+              name: 'Cadeira Extensora Unilateral',
+              muscle: 'Quadríceps',
+              svgType: 'leg_ext_uni',
+              obs: '',
+              badges: [],
+              execution: 'Eixo da máquina alinhado ao joelho, rolo logo acima do tornozelo. Segure nas alças, estenda uma perna até contração máxima do quadríceps e desça devagar.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '8-12', defaultReps: 10, rest: 120 },
+                { type: 'normal', label: '4', targetReps: '8-12', defaultReps: 10, rest: 120 },
+              ]
+            },
+            {
+              id: 'd5',
+              name: 'Cadeira Extensora Bilateral',
+              muscle: 'Quadríceps',
+              svgType: 'leg_ext_bi',
+              obs: 'Isometria: segurar 2s no topo a cada rep nas 3 primeiras séries; última série carga máxima até falhar.',
+              badges: ['Isometria 2s', 'Série Máx'],
+              execution: 'Mesmo ajuste da unilateral, estenda ambas as pernas simultaneamente esmagando o quadríceps no topo.',
+              sets: [
+                { type: 'iso', label: '1', targetReps: '10 (Iso 2s)', defaultReps: 10, rest: 120, note: '2s no topo' },
+                { type: 'iso', label: '2', targetReps: '10 (Iso 2s)', defaultReps: 10, rest: 120, note: '2s no topo' },
+                { type: 'iso', label: '3', targetReps: '10 (Iso 2s)', defaultReps: 10, rest: 120, note: '2s no topo' },
+                { type: 'special', label: 'MÁX', targetReps: 'Carga máx', defaultReps: 12, rest: 120 },
+              ]
+            },
+            {
+              id: 'd6',
+              name: 'Flexão Plantar em Pé na Máquina',
+              muscle: 'Panturrilha (Gastrocnêmio)',
+              svgType: 'standing_calf',
+              obs: 'Ou no Leg Press Horizontal.',
+              badges: [],
+              execution: 'Ombros sob as almofadas, ponta dos pés na borda da plataforma e joelhos estendidos. Desça os calcanhares ao alongamento máximo, faça breve pausa e suba o máximo na ponta dos pés.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '4', targetReps: '15', defaultReps: 15, rest: 120 },
+              ]
+            },
+            {
+              id: 'd7',
+              name: 'Panturrilha Sentado Máquina',
+              muscle: 'Panturrilha (Sóleo)',
+              svgType: 'seated_calf',
+              obs: '',
+              badges: [],
+              execution: 'Apoio firme sobre a ponta das coxas próximo aos joelhos. Desça bem os calcanhares para alongar o sóleo, suba contraindo ao máximo e controle a descida.',
+              sets: [
+                { type: 'normal', label: '1', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '2', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '3', targetReps: '15', defaultReps: 15, rest: 120 },
+                { type: 'normal', label: '4', targetReps: '15', defaultReps: 15, rest: 120 },
+              ]
+            }
+          ]
+        }
+      };
+
+      // =========================================================================
+      // 2. ILUSTRAÇÕES MINIMALISTAS EM SVG (LINHA BRANCA + FOCO MUSCULAR VERMELHO)
+      // =========================================================================
+      function getExerciseSVG(type, muscleLabel) {
+        const defs = `
+          <defs>
+            <marker id="arr-${type}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 1 2 L 8 5 L 1 8 z" fill="#E11D48" />
+            </marker>
+          </defs>
+        `;
+
+        const drawings = {
+          peck_deck: `
+            <rect x="116" y="24" width="48" height="80" rx="6" fill="none" stroke="#3F3F46" stroke-width="2"/>
+            <line x1="80" y1="24" x2="200" y2="24" stroke="#52525B" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="86" y1="24" x2="86" y2="76" stroke="#52525B" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="194" y1="24" x2="194" y2="76" stroke="#52525B" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="112" y="106" width="56" height="8" rx="3" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+            <circle cx="140" cy="40" r="10" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M122 58 Q140 52 158 58 L154 96 L126 96 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 60 Q133 70 139 62 Q147 70 154 60 L152 72 Q140 76 128 72 Z" fill="#E11D48" fill-opacity="0.85"/>
+            <path d="M122 60 L92 66 L86 74" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M158 60 L188 66 L194 74" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M128 96 L122 132 M152 96 L158 132" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M92 88 Q112 96 124 84" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <path d="M188 88 Q168 96 156 84" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          bench_flat: `
+            <line x1="65" y1="102" x2="205" y2="102" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="85" y1="104" x2="85" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <line x1="185" y1="104" x2="185" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <line x1="108" y1="44" x2="108" y2="102" stroke="#3F3F46" stroke-width="2"/>
+            <circle cx="88" cy="88" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M100 94 L166 94 L182 100 L198 132" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="122" cy="88" rx="14" ry="6" fill="#E11D48" fill-opacity="0.85"/>
+            <path d="M118 90 L118 44" stroke="#E4E4E7" stroke-width="2.6" stroke-linecap="round"/>
+            <line x1="92" y1="44" x2="144" y2="44" stroke="#A1A1AA" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="118" cy="44" r="14" fill="none" stroke="#71717A" stroke-width="2.5"/>
+            <line x1="146" y1="74" x2="146" y2="40" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <line x1="156" y1="40" x2="156" y2="74" stroke="#E11D48" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arr-${type})"/>
+          `,
+          bench_incline: `
+            <path d="M78 62 L144 102 L195 102" fill="none" stroke="#52525B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="96" y1="74" x2="96" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <line x1="178" y1="104" x2="178" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <circle cx="94" cy="54" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M104 66 L146 94 L182 96 L198 132" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="118" cy="70" rx="12" ry="6" transform="rotate(30 118 70)" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M116 68 L128 32" stroke="#E4E4E7" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="128" cy="32" r="13" fill="none" stroke="#71717A" stroke-width="2.5"/>
+            <line x1="156" y1="68" x2="156" y2="30" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          cable_crossover: `
+            <line x1="56" y1="20" x2="56" y2="136" stroke="#52525B" stroke-width="3"/>
+            <line x1="224" y1="20" x2="224" y2="136" stroke="#52525B" stroke-width="3"/>
+            <circle cx="62" cy="28" r="4" fill="#71717A"/>
+            <circle cx="218" cy="28" r="4" fill="#71717A"/>
+            <line x1="62" y1="28" x2="128" y2="84" stroke="#71717A" stroke-width="1.6"/>
+            <line x1="218" y1="28" x2="152" y2="84" stroke="#71717A" stroke-width="1.6"/>
+            <circle cx="140" cy="38" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M124 54 L156 54 L150 92 L130 92 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 57 L154 57 L151 70 L129 70 Z" fill="#E11D48" fill-opacity="0.85"/>
+            <path d="M124 56 L106 72 L128 84" fill="none" stroke="#E4E4E7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M156 56 L174 72 L152 84" fill="none" stroke="#E4E4E7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M132 92 L124 134 M148 92 L156 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M90 58 L114 82" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <path d="M190 58 L166 82" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          machine_press: `
+            <rect x="66" y="24" width="34" height="110" rx="4" fill="none" stroke="#3F3F46" stroke-width="2"/>
+            <path d="M100 32 L156 32 L162 72" fill="none" stroke="#52525B" stroke-width="3" stroke-linecap="round"/>
+            <line x1="108" y1="54" x2="108" y2="104" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="108" y1="104" x2="148" y2="104" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="122" cy="48" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M118 62 L118 98 L152 100 L156 134" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="127" cy="72" rx="7" ry="10" fill="#E11D48" fill-opacity="0.88"/>
+            <path d="M122 68 L178 70" stroke="#E4E4E7" stroke-width="2.6" stroke-linecap="round"/>
+            <line x1="168" y1="84" x2="206" y2="84" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          triceps_pushdown: `
+            <line x1="196" y1="20" x2="196" y2="136" stroke="#52525B" stroke-width="3"/>
+            <line x1="176" y1="24" x2="196" y2="24" stroke="#52525B" stroke-width="3"/>
+            <circle cx="176" cy="28" r="4" fill="#71717A"/>
+            <line x1="176" y1="32" x2="156" y2="88" stroke="#71717A" stroke-width="1.8"/>
+            <circle cx="126" cy="36" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 48 L126 92 L120 134 M126 92 L134 134" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M126 54 L132 76 L156 88" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="123" cy="67" rx="4.5" ry="10" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M164 62 Q172 80 164 98" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          triceps_skull_cable: `
+            <line x1="78" y1="20" x2="78" y2="136" stroke="#52525B" stroke-width="3"/>
+            <circle cx="84" cy="42" r="4" fill="#71717A"/>
+            <line x1="84" y1="42" x2="176" y2="54" stroke="#71717A" stroke-width="1.8"/>
+            <circle cx="148" cy="48" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M138 60 L118 96 L104 134 M118 96 L138 134" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M138 62 L158 58 L184 54" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="148" cy="63" rx="9" ry="4" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M166 40 Q186 44 198 54" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          triceps_overhead_cable: `
+            <line x1="78" y1="20" x2="78" y2="136" stroke="#52525B" stroke-width="3"/>
+            <circle cx="84" cy="96" r="4" fill="#71717A"/>
+            <line x1="84" y1="96" x2="146" y2="32" stroke="#71717A" stroke-width="1.8"/>
+            <circle cx="146" cy="54" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M138 66 L128 98 L116 134 M128 98 L146 134" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M136 66 L134 42 L156 26" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="131" cy="52" rx="4.5" ry="10" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M148 22 Q166 20 176 30" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          cable_crunch: `
+            <line x1="198" y1="20" x2="198" y2="136" stroke="#52525B" stroke-width="3"/>
+            <circle cx="192" cy="28" r="4" fill="#71717A"/>
+            <line x1="192" y1="28" x2="142" y2="66" stroke="#71717A" stroke-width="1.8"/>
+            <circle cx="148" cy="64" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M136 74 Q112 84 114 106 L114 132 L84 132" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M134 74 L144 68" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M126 88 Q128 98 122 106" fill="none" stroke="#E11D48" stroke-width="7" stroke-linecap="round" stroke-opacity="0.9"/>
+            <path d="M164 70 Q168 96 150 112" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          pullup: `
+            <line x1="70" y1="26" x2="210" y2="26" stroke="#71717A" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="140" cy="46" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M122 60 L158 60 L150 98 L130 98 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M124 62 L138 66 L133 90 Z" fill="#E11D48" fill-opacity="0.88"/>
+            <path d="M156 62 L142 66 L147 90 Z" fill="#E11D48" fill-opacity="0.88"/>
+            <path d="M122 60 L96 46 L96 26" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M158 60 L184 46 L184 26" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M134 98 L132 132 M146 98 L148 132" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="80" y1="86" x2="80" y2="54" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <line x1="200" y1="86" x2="200" y2="54" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          lat_pulldown: `
+            <line x1="140" y1="16" x2="140" y2="38" stroke="#71717A" stroke-width="1.8"/>
+            <path d="M84 40 Q140 36 196 40" fill="none" stroke="#A1A1AA" stroke-width="3" stroke-linecap="round"/>
+            <rect x="116" y="108" width="48" height="8" rx="3" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+            <circle cx="140" cy="54" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M124 68 L156 68 L150 104 L130 104 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 70 L138 74 L133 96 Z" fill="#E11D48" fill-opacity="0.88"/>
+            <path d="M154 70 L142 74 L147 96 Z" fill="#E11D48" fill-opacity="0.88"/>
+            <path d="M124 68 L94 56 L92 40" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M156 68 L186 56 L188 40" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M130 104 L126 134 M150 104 L154 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="76" y1="46" x2="76" y2="80" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <line x1="204" y1="46" x2="204" y2="80" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          seated_row: `
+            <line x1="68" y1="28" x2="68" y2="134" stroke="#52525B" stroke-width="3"/>
+            <line x1="94" y1="104" x2="210" y2="104" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="74" cy="84" r="4" fill="#71717A"/>
+            <line x1="74" y1="84" x2="146" y2="84" stroke="#71717A" stroke-width="1.8"/>
+            <circle cx="176" cy="46" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M174 58 L170 98 L126 102 L92 122" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M172 64 L182 84 L148 84" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="176" cy="74" rx="6" ry="12" fill="#E11D48" fill-opacity="0.9"/>
+            <line x1="126" y1="70" x2="162" y2="70" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          bent_row: `
+            <circle cx="172" cy="44" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M162 54 L118 76 L112 106 L104 134 M118 76 L132 134" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="138" cy="63" rx="14" ry="6" transform="rotate(-26 138 63)" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M156 58 L148 92 L158 106" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="158" cy="106" r="12" fill="none" stroke="#71717A" stroke-width="2.5"/>
+            <line x1="184" y1="106" x2="174" y2="74" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          straight_arm_pulldown: `
+            <line x1="204" y1="20" x2="204" y2="136" stroke="#52525B" stroke-width="3"/>
+            <circle cx="198" cy="28" r="4" fill="#71717A"/>
+            <line x1="198" y1="28" x2="152" y2="92" stroke="#71717A" stroke-width="1.8"/>
+            <circle cx="128" cy="42" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M122 54 L106 88 L104 134 M106 88 L122 134" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M122 58 L152 92" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="114" cy="70" rx="5.5" ry="12" transform="rotate(20 114 70)" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M168 58 Q168 88 140 104" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          machine_row: `
+            <rect x="64" y="24" width="32" height="110" rx="4" fill="none" stroke="#3F3F46" stroke-width="2"/>
+            <line x1="126" y1="54" x2="126" y2="92" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="126" y1="104" x2="174" y2="104" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="96" y1="68" x2="148" y2="74" stroke="#71717A" stroke-width="2.5"/>
+            <circle cx="136" cy="46" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M138 60 L152 98 L138 132" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M142 64 L172 72 L148 76" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <ellipse cx="148" cy="70" rx="7" ry="10" fill="#E11D48" fill-opacity="0.9"/>
+            <line x1="162" y1="56" x2="198" y2="56" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          incline_curl: `
+            <path d="M84 56 L138 102 L184 102" fill="none" stroke="#52525B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="100" y1="70" x2="100" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <line x1="172" y1="104" x2="172" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <circle cx="102" cy="48" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M110 60 L142 96 L174 98 L186 132" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M116 66 L112 100 L142 86" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="146" cy="84" r="5.5" fill="#71717A"/>
+            <ellipse cx="118" cy="84" rx="5" ry="10" fill="#E11D48" fill-opacity="0.92"/>
+            <path d="M132 108 Q154 104 156 80" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          scott_curl: `
+            <line x1="138" y1="62" x2="178" y2="96" stroke="#52525B" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="154" y1="78" x2="154" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <line x1="88" y1="104" x2="128" y2="104" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="122" cy="46" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M118 58 L110 100 L134 106 L132 134" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M126 62 L156 84 L172 62" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="174" cy="58" r="5.5" fill="#71717A"/>
+            <ellipse cx="144" cy="72" rx="9" ry="4.5" transform="rotate(35 144 72)" fill="#E11D48" fill-opacity="0.92"/>
+            <path d="M188 86 Q192 64 178 48" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          hammer_curl: `
+            <circle cx="140" cy="34" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 48 L154 48 L150 90 L130 90 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M132 90 L128 134 M148 90 L152 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M126 52 L118 92" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="113" y="90" width="10" height="5" rx="2" fill="#71717A"/>
+            <path d="M154 52 L162 78 L174 58" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="171" y="50" width="6" height="12" rx="2" fill="#71717A"/>
+            <ellipse cx="161" cy="66" rx="4.5" ry="9" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M184 82 Q192 66 184 50" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          shoulder_press: `
+            <line x1="118" y1="48" x2="118" y2="104" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="114" y1="104" x2="166" y2="104" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="140" cy="48" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 62 L154 62 L150 100 L130 100 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M130 100 L122 134 M150 100 L158 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="124" cy="64" r="6" fill="#E11D48" fill-opacity="0.9"/>
+            <circle cx="156" cy="64" r="6" fill="#E11D48" fill-opacity="0.9"/>
+            <path d="M124 62 L106 50 L114 26" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M156 62 L174 50 L166 26" fill="none" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="104" y="22" width="18" height="6" rx="2" fill="#71717A"/>
+            <rect x="158" y="22" width="18" height="6" rx="2" fill="#71717A"/>
+            <line x1="92" y1="54" x2="92" y2="24" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <line x1="188" y1="54" x2="188" y2="24" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          lateral_raise: `
+            <circle cx="140" cy="36" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 50 L154 50 L150 92 L130 92 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M132 92 L128 134 M148 92 L152 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="124" cy="52" r="6" fill="#E11D48" fill-opacity="0.92"/>
+            <circle cx="156" cy="52" r="6" fill="#E11D48" fill-opacity="0.92"/>
+            <path d="M124 52 L84 54" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M156 52 L196 54" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="76" y="49" width="8" height="10" rx="2" fill="#71717A"/>
+            <rect x="196" y="49" width="8" height="10" rx="2" fill="#71717A"/>
+            <path d="M90 88 Q82 74 84 62" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <path d="M190 88 Q198 74 196 62" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          cable_lateral: `
+            <line x1="74" y1="20" x2="74" y2="136" stroke="#52525B" stroke-width="3"/>
+            <circle cx="80" cy="118" r="4" fill="#71717A"/>
+            <line x1="80" y1="118" x2="200" y2="54" stroke="#71717A" stroke-width="1.6"/>
+            <circle cx="144" cy="36" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M130 50 L158 50 L154 92 L134 92 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M136 92 L132 134 M152 92 L156 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M130 52 L122 86" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M158 52 L200 54" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="160" cy="52" r="6.5" fill="#E11D48" fill-opacity="0.92"/>
+            <path d="M194 92 Q206 76 204 62" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          reverse_fly_cable: `
+            <line x1="202" y1="20" x2="202" y2="136" stroke="#52525B" stroke-width="3"/>
+            <circle cx="196" cy="54" r="4" fill="#71717A"/>
+            <line x1="196" y1="54" x2="88" y2="54" stroke="#71717A" stroke-width="1.6" stroke-dasharray="3 2"/>
+            <circle cx="138" cy="36" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M124 50 L152 50 L148 92 L128 92 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M130 92 L126 134 M146 92 L150 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M124 54 L86 54" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="126" cy="55" rx="7" ry="5" fill="#E11D48" fill-opacity="0.92"/>
+            <line x1="120" y1="40" x2="84" y2="40" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          shrug_smith: `
+            <line x1="82" y1="20" x2="82" y2="136" stroke="#3F3F46" stroke-width="2.5"/>
+            <line x1="198" y1="20" x2="198" y2="136" stroke="#3F3F46" stroke-width="2.5"/>
+            <line x1="72" y1="90" x2="208" y2="90" stroke="#A1A1AA" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="140" cy="36" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M122 50 L158 50 L152 92 L128 92 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M132 45 L148 45 L158 54 L122 54 Z" fill="#E11D48" fill-opacity="0.92"/>
+            <path d="M122 52 L116 90 M158 52 L164 90" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M132 92 L128 134 M148 92 L152 134" stroke="#E4E4E7" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="112" y1="48" x2="112" y2="30" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <line x1="168" y1="48" x2="168" y2="30" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          stiff: `
+            <circle cx="184" cy="54" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M172 60 L114 66 L108 132 M114 66 L124 132" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M110 70 L106 104" stroke="#E11D48" stroke-width="7" stroke-linecap="round" stroke-opacity="0.9"/>
+            <path d="M158 64 L148 112" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="148" cy="112" r="12" fill="none" stroke="#71717A" stroke-width="2.5"/>
+            <line x1="102" y1="54" x2="80" y2="54" stroke="#E11D48" stroke-width="2" marker-end="url(#arr-${type})"/>
+            <line x1="176" y1="110" x2="176" y2="78" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          seated_leg_curl: `
+            <line x1="98" y1="36" x2="98" y2="96" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="98" y1="96" x2="152" y2="96" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="112" y1="96" x2="112" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <circle cx="112" cy="40" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M110 52 L110 92 L156 92 L138 124" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="134" cy="96" rx="15" ry="4.5" fill="#E11D48" fill-opacity="0.92"/>
+            <circle cx="136" cy="126" r="5.5" fill="#71717A"/>
+            <path d="M174 106 Q168 126 148 130" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          lying_leg_curl: `
+            <path d="M74 96 L154 96 L186 106" fill="none" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="90" y1="98" x2="90" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <line x1="170" y1="102" x2="170" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <circle cx="88" cy="82" r="8.5" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M98 88 L156 90 L182 54" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="150" cy="85" rx="14" ry="4.5" fill="#E11D48" fill-opacity="0.92"/>
+            <circle cx="184" cy="52" r="5.5" fill="#71717A"/>
+            <path d="M204 86 Q204 66 190 54" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          hip_thrust: `
+            <path d="M76 82 L106 82 L106 132" fill="none" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="176" y1="128" x2="210" y2="128" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="88" cy="70" r="8.5" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M100 78 L156 76 L184 82 L188 124" fill="none" stroke="#E4E4E7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="154" cy="80" rx="13" ry="6.5" fill="#E11D48" fill-opacity="0.92"/>
+            <line x1="150" y1="68" x2="150" y2="90" stroke="#A1A1AA" stroke-width="3" stroke-linecap="round"/>
+            <line x1="150" y1="62" x2="150" y2="38" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          leg_raise: `
+            <line x1="94" y1="30" x2="94" y2="134" stroke="#52525B" stroke-width="3"/>
+            <line x1="94" y1="62" x2="136" y2="62" stroke="#52525B" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="110" cy="36" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M108 48 L108 90 L162 84" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M108 54 L132 62" stroke="#E4E4E7" stroke-width="2.4" stroke-linecap="round"/>
+            <ellipse cx="112" cy="80" rx="5.5" ry="9" fill="#E11D48" fill-opacity="0.92"/>
+            <path d="M150 120 Q174 112 174 88" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          hip_adduction: `
+            <rect x="114" y="28" width="52" height="68" rx="6" fill="none" stroke="#3F3F46" stroke-width="2"/>
+            <circle cx="140" cy="38" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M126 52 L154 52 L152 86 L128 86 Z" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M128 86 L100 108 L104 134" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M152 86 L180 108 L176 134" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M124 94 L112 106" stroke="#E11D48" stroke-width="6" stroke-linecap="round"/>
+            <path d="M156 94 L168 106" stroke="#E11D48" stroke-width="6" stroke-linecap="round"/>
+            <line x1="90" y1="118" x2="122" y2="118" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <line x1="190" y1="118" x2="158" y2="118" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          smith_squat: `
+            <line x1="136" y1="18" x2="136" y2="136" stroke="#3F3F46" stroke-width="2.5"/>
+            <circle cx="144" cy="40" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <circle cx="136" cy="52" r="11" fill="none" stroke="#71717A" stroke-width="2.5"/>
+            <path d="M138 54 L116 92 L158 96 L150 134" fill="none" stroke="#E4E4E7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="142" cy="91" rx="14" ry="5" fill="#E11D48" fill-opacity="0.92"/>
+            <line x1="178" y1="42" x2="178" y2="80" stroke="#E11D48" stroke-width="2" stroke-dasharray="3 2" marker-end="url(#arr-${type})"/>
+            <line x1="190" y1="80" x2="190" y2="42" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          leg_press: `
+            <line x1="94" y1="128" x2="212" y2="28" stroke="#3F3F46" stroke-width="3"/>
+            <line x1="78" y1="86" x2="114" y2="122" stroke="#52525B" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="174" y1="34" x2="200" y2="64" stroke="#71717A" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="88" cy="76" r="8.5" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M98 86 L124 114 L144 82 L182 52" fill="none" stroke="#E4E4E7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="136" cy="95" rx="13" ry="5" transform="rotate(-55 136 95)" fill="#E11D48" fill-opacity="0.92"/>
+            <line x1="148" y1="54" x2="176" y2="30" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          leg_ext_uni: `
+            <line x1="98" y1="36" x2="98" y2="96" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="98" y1="96" x2="148" y2="96" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="112" y1="96" x2="112" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <circle cx="112" cy="40" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M110 52 L110 92 L152 92 L190 88" fill="none" stroke="#E4E4E7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M148 94 L148 130" stroke="#52525B" stroke-width="2.2" stroke-linecap="round"/>
+            <ellipse cx="136" cy="87" rx="14" ry="4.5" fill="#E11D48" fill-opacity="0.92"/>
+            <circle cx="186" cy="82" r="5" fill="#71717A"/>
+            <path d="M174 122 Q196 112 198 92" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          leg_ext_bi: `
+            <line x1="96" y1="36" x2="96" y2="96" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="96" y1="96" x2="148" y2="96" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="110" y1="96" x2="110" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <circle cx="110" cy="40" r="9" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M108 52 L108 92 L152 92 L192 86" fill="none" stroke="#E4E4E7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M152 96 L190 92" stroke="#A1A1AA" stroke-width="2.2" stroke-linecap="round"/>
+            <ellipse cx="136" cy="86" rx="15" ry="5" fill="#E11D48" fill-opacity="0.92"/>
+            <circle cx="188" cy="82" r="5.5" fill="#71717A"/>
+            <path d="M174 122 Q198 112 200 90" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+            <text x="160" y="66" fill="#E11D48" font-size="10" font-weight="800">ISO 2s</text>
+          `,
+          standing_calf: `
+            <line x1="92" y1="22" x2="92" y2="134" stroke="#3F3F46" stroke-width="2.5"/>
+            <rect x="122" y="122" width="38" height="10" rx="2" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+            <line x1="92" y1="44" x2="148" y2="44" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="140" cy="34" r="8.5" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M140 46 L140 92 L136 122 M140 92 L146 122" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="134" cy="108" rx="4" ry="9" fill="#E11D48" fill-opacity="0.92"/>
+            <ellipse cx="148" cy="108" rx="4" ry="9" fill="#E11D48" fill-opacity="0.92"/>
+            <line x1="176" y1="120" x2="176" y2="86" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `,
+          seated_calf: `
+            <line x1="96" y1="92" x2="134" y2="92" stroke="#52525B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="112" y1="94" x2="112" y2="134" stroke="#52525B" stroke-width="2.5"/>
+            <rect x="150" y="122" width="26" height="10" rx="2" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+            <circle cx="114" cy="40" r="8.5" fill="none" stroke="#E4E4E7" stroke-width="2.2"/>
+            <path d="M114 50 L114 88 L156 88 L158 122" fill="none" stroke="#E4E4E7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="142" y="76" width="24" height="8" rx="3" fill="#71717A"/>
+            <ellipse cx="153" cy="106" rx="4.5" ry="10" fill="#E11D48" fill-opacity="0.92"/>
+            <line x1="184" y1="118" x2="184" y2="84" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arr-${type})"/>
+          `
+        };
+
+        const body = drawings[type] || drawings.bench_flat;
+
+        return `
+          <div class="relative rounded-xl bg-[#0B0B0D] border border-[#24242B] overflow-hidden">
+            <div class="absolute top-2.5 left-3 flex items-center gap-1.5">
+              <span class="h-2 w-2 rounded-full bg-[#E11D48]"></span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-zinc-300">${muscleLabel}</span>
+            </div>
+            <svg viewBox="0 0 280 148" class="w-full h-36 sm:h-40 block" role="img" aria-label="Ilustração de execução para ${muscleLabel}">
+              ${defs}
+              <line x1="20" y1="136" x2="260" y2="136" stroke="#1E1E24" stroke-width="1.5" stroke-dasharray="4 4"/>
+              ${body}
+            </svg>
+          </div>
+        `;
+      }
+
+      // =========================================================================
+      // 3. GERENCIAMENTO DE ESTADO E PERSISTÊNCIA (LOCALSTORAGE)
+      // =========================================================================
+      const STORAGE_KEY = 'iron_abcd_hypertrophy_v1';
+
+      function getCurrentWeekKey() {
+        const now = new Date();
+        const start = new Date(now.getFullYear(), 0, 1);
+        const days = Math.floor((now - start) / (24 * 60 * 60 * 1000));
+        const weekNum = Math.ceil((days + start.getDay() + 1) / 7);
+        return `${now.getFullYear()}-W${weekNum}`;
+      }
+
+      function loadState() {
+        const defaultState = {
+          activeTab: 'workouts',
+          activeWorkout: 'A',
+          soundEnabled: true,
+          weekKey: getCurrentWeekKey(),
+          weeklyDone: [],
+          logs: {},
+          history: []
+        };
+
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return defaultState;
+          const parsed = JSON.parse(raw);
+          const merged = Object.assign({}, defaultState, parsed);
+
+          const currentWeek = getCurrentWeekKey();
+          if (merged.weekKey !== currentWeek) {
+            merged.weekKey = currentWeek;
+            merged.weeklyDone = [];
+          }
+          return merged;
+        } catch (err) {
+          console.warn('Falha ao ler localStorage:', err);
+          return defaultState;
+        }
+      }
+
+      let state = loadState();
+      let expandedGuides = {};
+      let expandedHistory = {};
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          console.warn('Falha ao salvar localStorage:', err);
+        }
+      }
+
+      function getSetLog(exId, setIdx) {
+        if (!state.logs[exId]) state.logs[exId] = {};
+        if (!state.logs[exId][setIdx]) {
+          state.logs[exId][setIdx] = { weight: '', reps: '', done: false };
+        }
+        return state.logs[exId][setIdx];
+      }
+
+      // =========================================================================
+      // 4. WEB AUDIO API (ALERTA SONORO SUAVE) + VIBRAÇÃO
+      // =========================================================================
+      let audioCtx = null;
+
+      function unlockAudio() {
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) return;
+          if (!audioCtx) {
+            audioCtx = new AudioContextClass();
+          }
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+        } catch (err) {}
+      }
+
+      function playTimerDoneChime() {
+        try {
+          if (navigator.vibrate) {
+            navigator.vibrate([180, 90, 180, 90, 260]);
+          }
+        } catch (err) {}
+
+        if (!state.soundEnabled) return;
+
+        try {
+          unlockAudio();
+          if (!audioCtx) return;
+
+          const now = audioCtx.currentTime;
+          const notes = [660, 880, 1100];
+          notes.forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now + idx * 0.14);
+
+            gain.gain.setValueAtTime(0.001, now + idx * 0.14);
+            gain.gain.exponentialRampToValueAtTime(0.16, now + idx * 0.14 + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.14 + 0.28);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.14);
+            osc.stop(now + idx * 0.14 + 0.3);
+          });
+        } catch (err) {
+          console.warn('Áudio indisponível:', err);
+        }
+      }
+
+      // =========================================================================
+      // 5. CRONÔMETRO DA SESSÃO & CRONÔMETRO DE DESCANSO
+      // =========================================================================
+      const sessionTimer = {
+        running: false,
+        elapsedSec: 0,
+        intervalId: null
+      };
+
+      const restTimer = {
+        active: false,
+        paused: false,
+        totalSec: 120,
+        remainingSec: 120,
+        exerciseHint: '',
+        intervalId: null
+      };
+
+      function formatMMSS(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        const mins = Math.floor(s / 60);
+        const rem = s % 60;
+        return `${String(mins).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+      }
+
+      function formatDurationLabel(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        const h = Math.floor(s / 3600);
+        const m = Math.floor((s % 3600) / 60);
+        const r = s % 60;
+        if (h > 0) return `${h}h ${String(m).padStart(2, '0')}min`;
+        if (m > 0) return `${m}min ${String(r).padStart(2, '0')}s`;
+        return `${r}s`;
+      }
+
+      function updateSessionTimerUI() {
+        const display = document.getElementById('session-time-display');
+        const dot = document.getElementById('session-dot');
+        if (!display || !dot) return;
+
+        display.textContent = formatMMSS(sessionTimer.elapsedSec);
+        if (sessionTimer.running) {
+          dot.className = 'h-2 w-2 rounded-full bg-[#E11D48] animate-pulse-soft';
+        } else {
+          dot.className = 'h-2 w-2 rounded-full bg-zinc-500';
+        }
+      }
+
+      function startSessionTimer() {
+        if (sessionTimer.running) return;
+        sessionTimer.running = true;
+        updateSessionTimerUI();
+        sessionTimer.intervalId = setInterval(() => {
+          sessionTimer.elapsedSec += 1;
+          updateSessionTimerUI();
+        }, 1000);
+      }
+
+      function toggleSessionTimer() {
+        unlockAudio();
+        if (sessionTimer.running) {
+          sessionTimer.running = false;
+          clearInterval(sessionTimer.intervalId);
+          updateSessionTimerUI();
+        } else {
+          startSessionTimer();
+        }
+      }
+
+      function resetSessionTimer() {
+        sessionTimer.running = false;
+        clearInterval(sessionTimer.intervalId);
+        sessionTimer.elapsedSec = 0;
+        updateSessionTimerUI();
+      }
+
+      function updateRestTimerUI() {
+        const bar = document.getElementById('rest-timer-bar');
+        const main = document.getElementById('main-content');
+        const display = document.getElementById('rest-time-display');
+        const fill = document.getElementById('rest-progress-fill');
+        const hint = document.getElementById('rest-exercise-hint');
+        const btnPause = document.getElementById('btn-rest-pause');
+
+        if (!restTimer.active) {
+          bar.classList.add('hidden');
+          main.classList.remove('pb-48');
+          main.classList.add('pb-28');
+          return;
+        }
+
+        bar.classList.remove('hidden');
+        main.classList.remove('pb-28');
+        main.classList.add('pb-48');
+
+        display.textContent = formatMMSS(restTimer.remainingSec);
+        hint.textContent = restTimer.exerciseHint ? `• ${restTimer.exerciseHint}` : '';
+
+        const pct = restTimer.totalSec > 0
+          ? Math.max(0, Math.min(100, (restTimer.remainingSec / restTimer.totalSec) * 100))
+          : 0;
+        fill.style.width = `${pct}%`;
+
+        btnPause.innerHTML = restTimer.paused
+          ? `<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>`
+          : `<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>`;
+      }
+
+      function startRestTimer(seconds, exerciseName) {
+        clearInterval(restTimer.intervalId);
+        restTimer.active = true;
+        restTimer.paused = false;
+        restTimer.totalSec = seconds;
+        restTimer.remainingSec = seconds;
+        restTimer.exerciseHint = exerciseName || '';
+        updateRestTimerUI();
+
+        restTimer.intervalId = setInterval(() => {
+          if (restTimer.paused) return;
+          restTimer.remainingSec -= 1;
+          if (restTimer.remainingSec <= 0) {
+            clearInterval(restTimer.intervalId);
+            restTimer.active = false;
+            updateRestTimerUI();
+            playTimerDoneChime();
+            showToast('Descanso finalizado! Hora da próxima série.');
+          } else {
+            updateRestTimerUI();
+          }
+        }, 1000);
+      }
+
+      function adjustRestTimer(deltaSec) {
+        if (!restTimer.active) return;
+        restTimer.remainingSec = Math.max(1, restTimer.remainingSec + deltaSec);
+        if (restTimer.remainingSec > restTimer.totalSec) {
+          restTimer.totalSec = restTimer.remainingSec;
+        }
+        updateRestTimerUI();
+      }
+
+      function toggleRestPause() {
+        if (!restTimer.active) return;
+        restTimer.paused = !restTimer.paused;
+        updateRestTimerUI();
+      }
+
+      function stopRestTimer() {
+        clearInterval(restTimer.intervalId);
+        restTimer.active = false;
+        restTimer.paused = false;
+        updateRestTimerUI();
+      }
+
+      // =========================================================================
+      // 6. TOAST & MODAL CUSTOMIZADOS
+      // =========================================================================
+      let toastTimeout = null;
+
+      function showToast(message) {
+        const box = document.getElementById('toast-box');
+        const msg = document.getElementById('toast-message');
+        msg.textContent = message;
+        box.classList.remove('hidden');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          box.classList.add('hidden');
+        }, 3200);
+      }
+
+      let modalOnConfirm = null;
+
+      function openModal({ tag, title, bodyHTML, confirmText, onConfirm }) {
+        document.getElementById('modal-tag').textContent = tag || 'Confirmação';
+        document.getElementById('modal-title').textContent = title || 'Confirmar ação';
+        document.getElementById('modal-body').innerHTML = bodyHTML || '';
+        document.getElementById('modal-confirm').textContent = confirmText || 'Confirmar';
+        modalOnConfirm = onConfirm;
+        document.getElementById('custom-modal').classList.remove('hidden');
+      }
+
+      function closeModal() {
+        document.getElementById('custom-modal').classList.add('hidden');
+        modalOnConfirm = null;
+      }
+
+      // =========================================================================
+      // 7. CÁLCULOS DE PROGRESSO E VOLUME
+      // =========================================================================
+      function parseWeight(val) {
+        if (val === '' || val === null || val === undefined) return 0;
+        const n = parseFloat(String(val).replace(',', '.'));
+        return Number.isFinite(n) && n > 0 ? n : 0;
+      }
+
+      function parseReps(val) {
+        if (val === '' || val === null || val === undefined) return 0;
+        const str = String(val).trim();
+        if (str.includes('+')) {
+          return str.split('+').reduce((acc, part) => {
+            const p = parseInt(part.trim(), 10);
+            return acc + (Number.isFinite(p) && p > 0 ? p : 0);
+          }, 0);
+        }
+        const n = parseInt(str, 10);
+        return Number.isFinite(n) && n > 0 ? n : 0;
+      }
+
+      function getWorkoutStats(workoutId) {
+        const workout = WORKOUTS[workoutId];
+        let totalSets = 0;
+        let completedSets = 0;
+        let volumeKg = 0;
+        const details = [];
+
+        workout.exercises.forEach((ex) => {
+          let exDoneSets = 0;
+          let exMaxWeight = 0;
+          let exVolume = 0;
+
+          ex.sets.forEach((setDef, idx) => {
+            totalSets += 1;
+            const log = getSetLog(ex.id, idx);
+            if (log.done) {
+              completedSets += 1;
+              exDoneSets += 1;
+              const w = parseWeight(log.weight);
+              const r = parseReps(log.reps) || setDef.defaultReps || 0;
+              volumeKg += w * r;
+              exVolume += w * r;
+              if (w > exMaxWeight) exMaxWeight = w;
+            }
+          });
+
+          if (exDoneSets > 0) {
+            details.push({
+              name: ex.name,
+              doneSets: exDoneSets,
+              totalSets: ex.sets.length,
+              maxWeight: exMaxWeight,
+              volume: Math.round(exVolume)
+            });
+          }
+        });
+
+        const percent = totalSets > 0 ? Math.round((completedSets / totalSets) * 100) : 0;
+        return {
+          totalSets,
+          completedSets,
+          percent,
+          volumeKg: Math.round(volumeKg),
+          details
+        };
+      }
+
+      function updateHeaderProgress() {
+        const wrap = document.getElementById('header-progress-wrap');
+        const subtitle = document.getElementById('header-subtitle');
+
+        if (state.activeTab !== 'workouts') {
+          wrap.classList.add('hidden');
+          subtitle.textContent = `Histórico • ${state.history.length} ${state.history.length === 1 ? 'sessão registrada' : 'sessões registradas'}`;
+          return;
+        }
+
+        wrap.classList.remove('hidden');
+        const workout = WORKOUTS[state.activeWorkout];
+        const stats = getWorkoutStats(state.activeWorkout);
+
+        subtitle.textContent = `${workout.shortLabel} — ${workout.title}`;
+        document.getElementById('progress-text').textContent = `${stats.percent}% (${stats.completedSets}/${stats.totalSets} séries)`;
+        document.getElementById('progress-bar').style.width = `${stats.percent}%`;
+      }
+
+      function updateSoundButtonUI() {
+        const btn = document.getElementById('btn-sound-toggle');
+        if (!btn) return;
+        btn.innerHTML = state.soundEnabled
+          ? `<svg class="w-4 h-4 text-[#E11D48]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H3v6h3l5 4V5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15.54 8.46a5 5 0 0 1 0 7.07M18.36 5.64a9 9 0 0 1 0 12.73"/></svg>`
+          : `<svg class="w-4 h-4 text-zinc-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H3v6h3l5 4V5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M22 9l-6 6m0-6l6 6"/></svg>`;
+      }
+
+      function updateBottomNavUI() {
+        const navW = document.getElementById('nav-workouts');
+        const navH = document.getElementById('nav-history');
+        const badge = document.getElementById('nav-history-badge');
+
+        const activeCls = 'bg-[#E11D48]/15 text-[#E11D48] border border-[#E11D48]/40';
+        const inactiveCls = 'bg-transparent text-zinc-400 border border-transparent hover:text-zinc-200';
+
+        navW.className = `h-12 rounded-xl flex items-center justify-center gap-2 text-sm font-bold transition active:scale-95 ${state.activeTab === 'workouts' ? activeCls : inactiveCls}`;
+        navH.className = `h-12 rounded-xl flex items-center justify-center gap-2 text-sm font-bold transition active:scale-95 ${state.activeTab === 'history' ? activeCls : inactiveCls}`;
+
+        if (state.history.length > 0) {
+          badge.textContent = state.history.length;
+          badge.classList.remove('hidden');
+        } else {
+          badge.classList.add('hidden');
+        }
+      }
+
+      // =========================================================================
+      // 8. RENDERIZAÇÃO DA ABA "TREINOS"
+      // =========================================================================
+      function renderWorkoutsView() {
+        const workout = WORKOUTS[state.activeWorkout];
+        const stats = getWorkoutStats(state.activeWorkout);
+        const weeklyCount = state.weeklyDone.length;
+
+        const workoutLetters = ['A', 'B', 'C', 'D'];
+        const weeklyPillsHTML = workoutLetters.map((letter) => {
+          const isDone = state.weeklyDone.includes(letter);
+          return `
+            <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-xs font-bold ${
+              isDone
+                ? 'bg-[#E11D48]/15 border-[#E11D48]/50 text-[#E11D48]'
+                : 'bg-[#0B0B0D] border-[#24242B] text-zinc-500'
+            }">
+              <span>${letter}</span>
+              ${isDone ? '<span>✓</span>' : '<span class="h-1.5 w-1.5 rounded-full bg-zinc-700"></span>'}
+            </div>
+          `;
+        }).join('');
+
+        const selectorHTML = workoutLetters.map((letter) => {
+          const isSelected = state.activeWorkout === letter;
+          const isDoneWeek = state.weeklyDone.includes(letter);
+          return `
+            <button
+              type="button"
+              data-select-workout="${letter}"
+              class="relative py-2.5 px-2 rounded-xl border text-center transition active:scale-95 ${
+                isSelected
+                  ? 'bg-[#E11D48] border-[#E11D48] text-white shadow-[0_4px_20px_rgba(225,29,72,0.35)]'
+                  : 'bg-[#141418] border-[#24242B] text-zinc-300 hover:bg-[#1A1A20]'
+              }"
+            >
+              <div class="text-base font-black leading-none">${letter}</div>
+              <div class="text-[10px] font-semibold mt-1 truncate ${isSelected ? 'text-white/90' : 'text-zinc-500'}">
+                ${letter === 'A' ? 'Peito/Tri' : letter === 'B' ? 'Costas/Bí' : letter === 'C' ? 'Ombro/Post' : 'Quad/Pant'}
+              </div>
+              ${isDoneWeek ? `<span class="absolute top-1.5 right-1.5 h-2 w-2 rounded-full ${isSelected ? 'bg-white' : 'bg-[#E11D48]'}"></span>` : ''}
+            </button>
+          `;
+        }).join('');
+
+        const exercisesHTML = workout.exercises.map((ex, exIndex) => {
+          const isGuideOpen = !!expandedGuides[ex.id];
+          const doneCount = ex.sets.filter((_, i) => getSetLog(ex.id, i).done).length;
+          const allDone = doneCount === ex.sets.length;
+
+          const badgesHTML = ex.badges.map((b) => `
+            <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wide bg-[#E11D48]/15 text-[#E11D48] border border-[#E11D48]/30">
+              ${b}
+            </span>
+          `).join('');
+
+          const setsRowsHTML = ex.sets.map((setDef, sIdx) => {
+            const log = getSetLog(ex.id, sIdx);
+            const isSpecial = setDef.type === 'special' || setDef.type === 'iso';
+            const isWarmup = setDef.type === 'warmup';
+
+            let tagStyle = 'bg-[#1E1E24] text-zinc-300 border-[#2C2C35]';
+            if (isSpecial) tagStyle = 'bg-[#E11D48]/15 text-[#E11D48] border-[#E11D48]/40';
+            if (isWarmup) tagStyle = 'bg-amber-500/10 text-amber-400 border-amber-500/30';
+
+            return `
+              <div class="grid grid-cols-[54px_1fr_1fr_48px] items-center gap-2 py-2 px-2 rounded-xl transition ${
+                log.done ? 'bg-[#E11D48]/10 border border-[#E11D48]/30' : 'bg-[#0E0E12] border border-[#1E1E24]'
+              }">
+                <div class="flex flex-col items-center justify-center">
+                  <span class="w-full text-center text-[10px] font-extrabold py-0.5 rounded-md border ${tagStyle}">
+                    ${setDef.label}
+                  </span>
+                  <span class="text-[10px] text-zinc-500 font-semibold mt-0.5 tabular-nums">
+                    ${setDef.rest}s
+                  </span>
+                </div>
+
+                <div>
+                  <label class="sr-only">Carga em kg</label>
+                  <input
+                    type="text"
+                    inputmode="decimal"
+                    data-input="weight"
+                    data-ex="${ex.id}"
+                    data-set="${sIdx}"
+                    value="${log.weight}"
+                    placeholder="kg"
+                    class="w-full h-11 px-2.5 rounded-xl bg-[#141418] border border-[#24242B] focus:border-[#E11D48] focus:outline-none text-center text-sm font-bold text-white placeholder-zinc-600 tabular-nums"
+                  />
+                </div>
+
+                <div>
+                  <label class="sr-only">Repetições</label>
+                  <input
+                    type="text"
+                    inputmode="numeric"
+                    data-input="reps"
+                    data-ex="${ex.id}"
+                    data-set="${sIdx}"
+                    value="${log.reps}"
+                    placeholder="${setDef.targetReps}"
+                    class="w-full h-11 px-2 rounded-xl bg-[#141418] border border-[#24242B] focus:border-[#E11D48] focus:outline-none text-center text-sm font-bold text-white placeholder-zinc-500 tabular-nums"
+                  />
+                </div>
+
+                <button
+                  type="button"
+                  data-toggle-set="${ex.id}:${sIdx}"
+                  aria-label="Marcar série ${setDef.label} concluída"
+                  class="h-11 w-11 mx-auto rounded-xl flex items-center justify-center border transition active:scale-90 ${
+                    log.done
+                      ? 'bg-[#E11D48] border-[#E11D48] text-white shadow-[0_0_12px_rgba(225,29,72,0.45)]'
+                      : 'bg-[#141418] border-[#2C2C35] text-zinc-500 hover:border-zinc-400'
+                  }"
+                >
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </button>
+              </div>
+              ${setDef.note ? `<div class="text-[11px] text-[#E11D48]/90 font-medium pl-2 -mt-1 mb-1">↳ ${setDef.note}</div>` : ''}
+            `;
+          }).join('');
+
+          return `
+            <article class="bg-[#141418] border ${allDone ? 'border-[#E11D48]/50' : 'border-[#24242B]'} rounded-2xl p-4 shadow-lg">
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span class="text-[11px] font-black text-[#E11D48] tabular-nums">
+                      ${String(exIndex + 1).padStart(2, '0')}
+                    </span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+                      ${ex.muscle}
+                    </span>
+                    ${badgesHTML}
+                  </div>
+                  <h3 class="text-base font-extrabold text-white leading-snug mt-1">
+                    ${ex.name}
+                  </h3>
+                </div>
+
+                <span class="shrink-0 text-xs font-bold tabular-nums px-2 py-1 rounded-lg ${
+                  allDone
+                    ? 'bg-[#E11D48]/20 text-[#E11D48]'
+                    : 'bg-[#0B0B0D] text-zinc-400 border border-[#24242B]'
+                }">
+                  ${doneCount}/${ex.sets.length}
+                </span>
+              </div>
+
+              ${ex.obs ? `
+                <div class="mt-2.5 px-3 py-2 rounded-xl bg-[#0B0B0D] border-l-2 border-[#E11D48] text-xs text-zinc-300 leading-relaxed">
+                  <span class="font-bold text-white">Nota:</span> ${ex.obs}
+                </div>
+              ` : ''}
+
+              <button
+                type="button"
+                data-toggle-guide="${ex.id}"
+                class="mt-3 w-full h-10 px-3 rounded-xl bg-[#0E0E12] border border-[#24242B] hover:border-zinc-600 flex items-center justify-between text-xs font-bold text-zinc-200 transition active:scale-[0.99]"
+              >
+                <span class="flex items-center gap-2">
+                  <svg class="w-4 h-4 text-[#E11D48]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z" />
+                  </svg>
+                  <span>Como fazer no aparelho</span>
+                </span>
+                <svg class="w-4 h-4 text-zinc-400 transition-transform duration-200 ${isGuideOpen ? 'rotate-180' : ''}" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+
+              ${isGuideOpen ? `
+                <div class="mt-2.5 space-y-2.5">
+                  ${getExerciseSVG(ex.svgType, ex.muscle)}
+                  <div class="p-3 rounded-xl bg-[#0B0B0D] border border-[#24242B] text-xs text-zinc-300 leading-relaxed">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#E11D48] mb-1">Ajuste e Execução</div>
+                    ${ex.execution}
+                  </div>
+                </div>
+              ` : ''}
+
+              <div class="grid grid-cols-[54px_1fr_1fr_48px] gap-2 mt-3.5 mb-1.5 px-2 text-[10px] font-bold uppercase tracking-wider text-zinc-500 text-center">
+                <span>Série</span>
+                <span>Carga (kg)</span>
+                <span>Reps</span>
+                <span>Feito</span>
+              </div>
+
+              <div class="space-y-1.5">
+                ${setsRowsHTML}
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        return `
+          <section class="bg-[#141418] border border-[#24242B] rounded-2xl p-3.5 mb-4">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-400">Meta Semanal (4x)</div>
+                <div class="text-sm font-extrabold text-white mt-0.5">
+                  ${weeklyCount}/4 treinos concluídos
+                </div>
+              </div>
+              ${weeklyCount > 0 ? `
+                <button
+                  type="button"
+                  id="btn-reset-week"
+                  class="text-[11px] font-bold text-zinc-400 hover:text-white px-2.5 py-1.5 rounded-lg bg-[#0B0B0D] border border-[#24242B]"
+                >Zerar semana</button>
+              ` : ''}
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+              ${weeklyPillsHTML}
+            </div>
+          </section>
+
+          <section class="grid grid-cols-4 gap-2 mb-4" aria-label="Selecionar treino">
+            ${selectorHTML}
+          </section>
+
+          <section class="mb-4 flex items-end justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-widest text-[#E11D48]">${workout.shortLabel}</span>
+              <h2 class="text-xl font-black text-white leading-tight">${workout.title}</h2>
+              <p class="text-xs text-zinc-400 mt-0.5">${workout.exercises.length} exercícios • Volume parcial: <strong class="text-zinc-200 tabular-nums">${stats.volumeKg.toLocaleString('pt-BR')} kg</strong></p>
+            </div>
+          </section>
+
+          <section class="space-y-3.5">
+            ${exercisesHTML}
+          </section>
+
+          <section class="mt-6">
+            <button
+              type="button"
+              id="btn-finish-workout"
+              class="w-full h-14 rounded-2xl bg-[#E11D48] hover:bg-[#BE123C] text-white font-extrabold text-base tracking-wide shadow-[0_6px_25px_rgba(225,29,72,0.4)] flex items-center justify-center gap-2.5 active:scale-[0.98] transition"
+            >
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Finalizar ${workout.shortLabel}</span>
+            </button>
+            <p class="text-center text-[11px] text-zinc-500 mt-2">
+              Registra no Histórico, marca na meta 4x e mantém suas cargas salvas.
+            </p>
+          </section>
+        `;
+      }
+
+      // =========================================================================
+      // 9. RENDERIZAÇÃO DA ABA "HISTÓRICO"
+      // =========================================================================
+      function renderHistoryView() {
+        const totalSessions = state.history.length;
+        const totalVolumeAll = state.history.reduce((acc, item) => acc + (item.volumeKg || 0), 0);
+
+        if (totalSessions === 0) {
+          return `
+            <div class="bg-[#141418] border border-[#24242B] rounded-2xl p-8 text-center mt-4">
+              <div class="h-14 w-14 mx-auto rounded-2xl bg-[#E11D48]/15 border border-[#E11D48]/30 flex items-center justify-center text-[#E11D48] mb-3">
+                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+              </div>
+              <h2 class="text-base font-extrabold text-white">Nenhum treino finalizado ainda</h2>
+              <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">
+                Complete suas séries na aba <strong>Treinos</strong> e toque em <strong>Finalizar Treino</strong> para acompanhar sua evolução de volume e duração aqui.
+              </p>
+              <button
+                type="button"
+                id="btn-go-workouts"
+                class="mt-5 h-11 px-5 rounded-xl bg-[#E11D48] text-white text-sm font-bold active:scale-95 transition"
+              >Ir para Treinos</button>
+            </div>
+          `;
+        }
+
+        const listHTML = state.history.map((item) => {
+          const dateObj = new Date(item.dateISO);
+          const dateStr = dateObj.toLocaleDateString('pt-BR', {
+            weekday: 'short',
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric'
+          });
+          const timeStr = dateObj.toLocaleTimeString('pt-BR', {
+            hour: '2-digit',
+            minute: '2-digit'
+          });
+          const isExpanded = !!expandedHistory[item.id];
+
+          const detailsHTML = (item.details || []).map((d) => `
+            <div class="flex items-center justify-between text-xs py-1.5 border-b border-[#1E1E24] last:border-0">
+              <span class="text-zinc-300 truncate pr-2">${d.name}</span>
+              <span class="text-zinc-400 shrink-0 tabular-nums">
+                ${d.doneSets}/${d.totalSets} • Máx <strong class="text-white">${d.maxWeight}kg</strong>
+              </span>
+            </div>
+          `).join('');
+
+          return `
+            <article class="bg-[#141418] border border-[#24242B] rounded-2xl p-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="h-11 w-11 rounded-xl bg-[#E11D48]/15 border border-[#E11D48]/40 text-[#E11D48] font-black text-lg flex items-center justify-center shrink-0">
+                    ${item.workoutId}
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="text-sm font-extrabold text-white truncate">${item.title}</h3>
+                    <p class="text-[11px] text-zinc-400 capitalize mt-0.5">${dateStr} • ${timeStr}</p>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  data-delete-history="${item.id}"
+                  aria-label="Excluir registro"
+                  class="h-8 w-8 rounded-lg bg-[#0B0B0D] border border-[#24242B] text-zinc-500 hover:text-[#E11D48] flex items-center justify-center shrink-0"
+                  title="Excluir registro"
+                >
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12M9 7V5h6v2m-7 3v8m4-8v8m4-8v8M7 7l1 13h8l1-13" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 mt-3.5">
+                <div class="bg-[#0B0B0D] border border-[#24242B] rounded-xl p-2.5 text-center">
+                  <div class="text-[10px] font-bold uppercase text-zinc-500">Volume</div>
+                  <div class="text-sm font-black text-white tabular-nums mt-0.5">${(item.volumeKg || 0).toLocaleString('pt-BR')} kg</div>
+                </div>
+                <div class="bg-[#0B0B0D] border border-[#24242B] rounded-xl p-2.5 text-center">
+                  <div class="text-[10px] font-bold uppercase text-zinc-500">Duração</div>
+                  <div class="text-sm font-black text-white tabular-nums mt-0.5">${formatDurationLabel(item.durationSec || 0)}</div>
+                </div>
+                <div class="bg-[#0B0B0D] border border-[#24242B] rounded-xl p-2.5 text-center">
+                  <div class="text-[10px] font-bold uppercase text-zinc-500">Séries</div>
+                  <div class="text-sm font-black text-[#E11D48] tabular-nums mt-0.5">${item.completedSets}/${item.totalSets}</div>
+                </div>
+              </div>
+
+              ${detailsHTML ? `
+                <button
+                  type="button"
+                  data-toggle-history="${item.id}"
+                  class="mt-3 w-full py-2 px-3 rounded-xl bg-[#0E0E12] border border-[#24242B] text-[11px] font-bold text-zinc-300 flex items-center justify-between"
+                >
+                  <span>Detalhes dos exercícios</span>
+                  <span>${isExpanded ? 'Ocultar ▲' : 'Ver ▼'}</span>
+                </button>
+                ${isExpanded ? `<div class="mt-2 px-2">${detailsHTML}</div>` : ''}
+              ` : ''}
+            </article>
+          `;
+        }).join('');
+
+        return `
+          <section class="grid grid-cols-2 gap-2.5 mb-4">
+            <div class="bg-[#141418] border border-[#24242B] rounded-2xl p-3.5">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-zinc-400">Treinos Concluídos</div>
+              <div class="text-2xl font-black text-white tabular-nums mt-1">${totalSessions}</div>
+            </div>
+            <div class="bg-[#141418] border border-[#24242B] rounded-2xl p-3.5">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-zinc-400">Volume Acumulado</div>
+              <div class="text-2xl font-black text-[#E11D48] tabular-nums mt-1">${totalVolumeAll.toLocaleString('pt-BR')} <span class="text-xs font-bold text-zinc-400">kg</span></div>
+            </div>
+          </section>
+
+          <section class="space-y-3">
+            ${listHTML}
+          </section>
+        `;
+      }
+
+      // =========================================================================
+      // 10. RENDER PRINCIPAL E EVENTOS DELEGADOS
+      // =========================================================================
+      function render() {
+        const main = document.getElementById('main-content');
+        main.innerHTML = state.activeTab === 'workouts' ? renderWorkoutsView() : renderHistoryView();
+        updateHeaderProgress();
+        updateBottomNavUI();
+        updateSoundButtonUI();
+        updateSessionTimerUI();
+        updateRestTimerUI();
+      }
+
+      function handleFinishWorkoutClick() {
+        const workout = WORKOUTS[state.activeWorkout];
+        const stats = getWorkoutStats(state.activeWorkout);
+
+        if (stats.completedSets === 0) {
+          showToast('Marque ao menos uma série concluída antes de finalizar.');
+          return;
+        }
+
+        openModal({
+          tag: workout.shortLabel,
+          title: `Finalizar ${workout.title}?`,
+          confirmText: 'Salvar e Finalizar',
+          bodyHTML: `
+            <p class="text-zinc-300">Seu treino será salvo no <strong>Histórico</strong> e as cargas digitadas permanecerão salvas para a próxima semana.</p>
+            <div class="grid grid-cols-3 gap-2 pt-1">
+              <div class="bg-[#0B0B0D] border border-[#24242B] rounded-xl p-2.5 text-center">
+                <div class="text-[10px] uppercase text-zinc-500 font-bold">Volume</div>
+                <div class="text-sm font-black text-white mt-0.5">${stats.volumeKg.toLocaleString('pt-BR')} kg</div>
+              </div>
+              <div class="bg-[#0B0B0D] border border-[#24242B] rounded-xl p-2.5 text-center">
+                <div class="text-[10px] uppercase text-zinc-500 font-bold">Séries</div>
+                <div class="text-sm font-black text-[#E11D48] mt-0.5">${stats.completedSets}/${stats.totalSets}</div>
+              </div>
+              <div class="bg-[#0B0B0D] border border-[#24242B] rounded-xl p-2.5 text-center">
+                <div class="text-[10px] uppercase text-zinc-500 font-bold">Tempo</div>
+                <div class="text-sm font-black text-white mt-0.5">${formatMMSS(sessionTimer.elapsedSec)}</div>
+              </div>
+            </div>
+          `,
+          onConfirm: () => {
+            const record = {
+              id: `sess_${Date.now()}`,
+              dateISO: new Date().toISOString(),
+              workoutId: workout.id,
+              title: `${workout.shortLabel} — ${workout.title}`,
+              durationSec: sessionTimer.elapsedSec,
+              volumeKg: stats.volumeKg,
+              completedSets: stats.completedSets,
+              totalSets: stats.totalSets,
+              details: stats.details
+            };
+            state.history.unshift(record);
+
+            if (!state.weeklyDone.includes(workout.id)) {
+              state.weeklyDone.push(workout.id);
+            }
+
+            workout.exercises.forEach((ex) => {
+              ex.sets.forEach((_, idx) => {
+                const log = getSetLog(ex.id, idx);
+                log.done = false;
+              });
+            });
+
+            stopRestTimer();
+            resetSessionTimer();
+
+            state.activeTab = 'history';
+            saveState();
+            closeModal();
+            render();
+            showToast(`${workout.shortLabel} concluído! Volume: ${stats.volumeKg.toLocaleString('pt-BR')} kg.`);
+          }
+        });
+      }
+
+      document.getElementById('main-content').addEventListener('click', (e) => {
+        const selectBtn = e.target.closest('[data-select-workout]');
+        if (selectBtn) {
+          state.activeWorkout = selectBtn.getAttribute('data-select-workout');
+          saveState();
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+
+        const guideBtn = e.target.closest('[data-toggle-guide]');
+        if (guideBtn) {
+          const exId = guideBtn.getAttribute('data-toggle-guide');
+          expandedGuides[exId] = !expandedGuides[exId];
+          render();
+          return;
+        }
+
+        const setBtn = e.target.closest('[data-toggle-set]');
+        if (setBtn) {
+          unlockAudio();
+          const [exId, setIdxStr] = setBtn.getAttribute('data-toggle-set').split(':');
+          const setIdx = parseInt(setIdxStr, 10);
+          const workout = WORKOUTS[state.activeWorkout];
+          const ex = workout.exercises.find((item) => item.id === exId);
+          if (!ex) return;
+
+          const setDef = ex.sets[setIdx];
+          const log = getSetLog(exId, setIdx);
+          log.done = !log.done;
+
+          if (log.done) {
+            if (!log.reps && setDef.defaultReps) {
+              log.reps = String(setDef.defaultReps);
+            }
+            if (!sessionTimer.running && sessionTimer.elapsedSec === 0) {
+              startSessionTimer();
+            }
+            startRestTimer(setDef.rest, ex.name.split('(')[0].trim());
+          }
+
+          saveState();
+          render();
+          return;
+        }
+
+        if (e.target.closest('#btn-finish-workout')) {
+          handleFinishWorkoutClick();
+          return;
+        }
+
+        if (e.target.closest('#btn-reset-week')) {
+          openModal({
+            tag: 'Meta Semanal',
+            title: 'Zerar marcações da semana?',
+            confirmText: 'Zerar',
+            bodyHTML: '<p>Isso limpa apenas os selos A, B, C e D da meta semanal 4x. Seu histórico e suas cargas continuam intactos.</p>',
+            onConfirm: () => {
+              state.weeklyDone = [];
+              saveState();
+              closeModal();
+              render();
+              showToast('Meta semanal zerada para nova semana.');
+            }
+          });
+          return;
+        }
+
+        if (e.target.closest('#btn-go-workouts')) {
+          state.activeTab = 'workouts';
+          saveState();
+          render();
+          return;
+        }
+
+        const toggleHist = e.target.closest('[data-toggle-history]');
+        if (toggleHist) {
+          const hId = toggleHist.getAttribute('data-toggle-history');
+          expandedHistory[hId] = !expandedHistory[hId];
+          render();
+          return;
+        }
+
+        const delHist = e.target.closest('[data-delete-history]');
+        if (delHist) {
+          const hId = delHist.getAttribute('data-delete-history');
+          openModal({
+            tag: 'Histórico',
+            title: 'Excluir este treino?',
+            confirmText: 'Excluir',
+            bodyHTML: '<p>Essa sessão será removida permanentemente do histórico.</p>',
+            onConfirm: () => {
+              state.history = state.history.filter((h) => h.id !== hId);
+              saveState();
+              closeModal();
+              render();
+              showToast('Registro removido do histórico.');
+            }
+          });
+        }
+      });
+
+      document.getElementById('main-content').addEventListener('input', (e) => {
+        const input = e.target.closest('[data-input]');
+        if (!input) return;
+
+        const field = input.getAttribute('data-input');
+        const exId = input.getAttribute('data-ex');
+        const setIdx = parseInt(input.getAttribute('data-set'), 10);
+
+        const log = getSetLog(exId, setIdx);
+        log[field] = input.value;
+        saveState();
+      });
+
+      document.getElementById('btn-session-timer').addEventListener('click', toggleSessionTimer);
+
+      document.getElementById('btn-sound-toggle').addEventListener('click', () => {
+        unlockAudio();
+        state.soundEnabled = !state.soundEnabled;
+        saveState();
+        updateSoundButtonUI();
+        showToast(state.soundEnabled ? 'Alerta sonoro ativado.' : 'Alerta sonoro silenciado.');
+      });
+
+      document.getElementById('btn-rest-minus').addEventListener('click', () => adjustRestTimer(-15));
+      document.getElementById('btn-rest-plus').addEventListener('click', () => adjustRestTimer(15));
+      document.getElementById('btn-rest-pause').addEventListener('click', toggleRestPause);
+      document.getElementById('btn-rest-skip').addEventListener('click', () => {
+        stopRestTimer();
+        showToast('Descanso pulado.');
+      });
+
+      document.getElementById('nav-workouts').addEventListener('click', () => {
+        state.activeTab = 'workouts';
+        saveState();
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('nav-history').addEventListener('click', () => {
+        state.activeTab = 'history';
+        saveState();
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('modal-cancel').addEventListener('click', closeModal);
+      document.getElementById('modal-close-x').addEventListener('click', closeModal);
+      document.getElementById('modal-confirm').addEventListener('click', () => {
+        if (typeof modalOnConfirm === 'function') modalOnConfirm();
+      });
+      document.getElementById('custom-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'custom-modal') closeModal();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
